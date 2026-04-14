@@ -1,0 +1,36 @@
+1. Introduction:
+----------------
+Ye script ab DYNAMIC hai. Aap isme kitni bhi PDF files ek saath use kar sakte hain. Duplicate questions apne aap remove ho jayenge.
+
+2. Files ki List kaise banayein?
+--------------------------------
+"extract_questions.py" file ko open karein. Bilkul upar aapko ye code milega:
+
+PDF_FILES = [
+    "SOFTWARE TESTING .pdf",
+    "software quality assurance.pdf"
+]
+
+Agar aapko koi naya PDF add karna hai, toh bas use comma (,) dekar "" ke andar likh dein.
+Example: 
+PDF_FILES = [
+    "file1.pdf",
+    "file2.pdf",
+    "exam_paper_2024.pdf"
+]
+
+3. Folder aur Output:
+---------------------
+Jab aap script ko run karenge:
+- Ye automatically ek folder banayega jiska naam hoga: "Extracted_Questions"
+- Saare PDFs ke questions unit-wise nikal kar "SQA.txt" file mein save ho jayenge.
+- Ye file aapko "Extracted_Questions" folder ke andar milegi.
+
+4. Script kaise run karein?
+---------------------------
+Cammand: python extract_questions.py
+
+5. Kya changes karne honge?
+---------------------------
+Sirf "PDF_FILES" wali list mein apne PDF filenames update karein. Baaki sab automation se ho jayega.
+Agar aap folder ka naam badalna chahte hain, toh "OUTPUT_FOLDER" wali line mein change kar sakte hain.

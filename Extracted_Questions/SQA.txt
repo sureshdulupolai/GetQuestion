@@ -1,0 +1,45 @@
+UNIT 1
+==========
+Q1. Define Quality and explain the different views/core components of quality.
+Q2. Explain the Principles of Total Quality Management (TQM) in detail.
+Q3. Discuss the Continual Improvement Cycle (PDCA) and differentiate between continuous and continual improvement.
+Q4. Explain the User's Gap and Producer's Gap in the context of quality.
+Q5. Define quality and explain different views/stakeholders of quality.
+Q6. Explain the relationship between quality and productivity.
+Q7. Explain financial aspects of quality.
+
+UNIT 2
+==========
+Q1. Explain the Software Testing Lifecycle (STLC) in detail.
+Q2. State and explain the basic Principles of Software Testing.
+Q3. Define Defect and explain the different categories of defects.
+Q4. Explain the Workbench concept and describe the Tester’s Workbench with a diagram.
+Q5. Differentiate between Verification and Validation (V&V).
+Q6. Write a short note on the Requirement Traceability Matrix (RTM).
+Q7. Explain challenges faced by testers.
+
+UNIT 3
+==========
+Q1. Explain Boundary Value Testing and its associated guidelines (Robustness, Worst- case).
+Q2. Describe the Equivalence Class Partitioning technique with an example and its types.
+Q3. Explain Cause-and-Effect Graphing technique and its significance.
+Q4. Explain Define/Use Testing (du-path, de-path).
+
+UNIT 4
+==========
+Q1. Explain the V-Model for software development and testing, listing its advantages and disadvantages.
+Q2. List and explain the different Methods of Verification.
+Q3. Discuss the different types of Reviews (Formal, Informal, Inspection) based on the lifecycle stage.
+Q4. Describe the Roles and Responsibilities of the development and testing groups in V&V .
+Q5. Explain the testing activities and procedures carried out during the Requirement Phase.
+Q6. What is an Audit? Explain the different types of audits.
+Q7. Explain benefits of reviews.
+
+UNIT 5
+==========
+Q1. Explain Acceptance Testing and its various forms (Alpha, Beta).
+Q2. Discuss Performance Testing and its types (Stress, Volume, Load).
+Q3. Write a short note on Regression Testing and its importance.
+Q4. Why do organizations use Commercial Off-the-Shelf (COTS) software? Explain its testing challenges.
+Q5. Explain Integration Testing (approaches: bottom-up, top-down, sandwich, big bang).
+
